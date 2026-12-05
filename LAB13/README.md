@@ -1,4 +1,4 @@
-LAB 4 - TRAO ĐỔI KHÓA DIFFIE–HELLMAN VÀ TCP SOCKET
+LAB 4 - TRAO ĐỔI KHÓA DIFFIE–HELLMAN VÀ TCP SOCKET (LAB 13)
 
 Thông tin sinh viên
 Họ và tên: Nguyễn Hoàng Tiến Đạt
